@@ -1,0 +1,42 @@
+# YOLOv8 Bitki Stres Tespiti - Gerekli Python Paketleri
+# Kurulum: pip install -r requirements.txt
+
+# YOLOv8 ve temel bağımlılıklar
+ultralytics>=8.0.0
+
+# Görüntü işleme
+opencv-python>=4.8.0
+opencv-python-headless>=4.8.0
+Pillow>=10.0.0
+
+# Bilimsel hesaplama
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Makine öğrenimi ve değerlendirme
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Deep Learning framework (PyTorch - YOLOv8 için gerekli)
+# GPU desteği için: torch>=2.0.0+cu118 torchvision>=0.15.0+cu118
+# CPU için aşağıdakiler yeterli:
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Veri işleme
+pandas>=2.0.0
+
+# İlerleme çubukları ve yardımcılar
+tqdm>=4.65.0
+
+# YAML yapılandırma dosyaları için
+PyYAML>=6.0
+
+# Tensorboard (eğitim izleme için)
+tensorboard>=2.13.0
+
+# İsteğe bağlı: Jupyter notebook desteği
+# jupyter>=1.0.0
+# ipywidgets>=8.0.0

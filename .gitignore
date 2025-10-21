@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Datasets - Büyük veri setleri
+Dataset_Total/
+images/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+
+# Ancak bazı örnek/sonuç görüntüleri dahil et
+!*_prediction.jpg
+!*_result.jpg
+!segmentasyon_sonucu.png
+
+# YOLOv8 model dosyaları ve eğitim sonuçları
+runs/
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.pb
+yolo*.pt
+
+# Model çıktıları
+weights/
+checkpoints/
+evaluation_results/
+
+# Geçici dosyalar
+temp_*.jpg
+temp_*.png
+*.tmp
+*.log
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Windows
+$RECYCLE.BIN/
+*.lnk
+
+# TensorBoard
+events.out.tfevents.*
+
+# CSV ve sonuç dosyaları (opsiyonel - isterseniz kaldırabilirsiniz)
+results.csv
+confusion_matrix*.png
+
+# Büyük cache dosyaları
+*.cache
+.cache/
